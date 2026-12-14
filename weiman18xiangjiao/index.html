@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>未满18香蕉_未满18香蕉品牌故事_未满18香蕉生活方式</title>
+<meta name="description" content="未满18香蕉是一个关注青春活力与健康生活的年轻化香蕉品牌，讲述种植故事、产品风味与都市轻食生活方式。">
+<meta name="keywords" content="未满18香蕉,青春香蕉品牌,轻食生活方式,健康水果">
+<meta name="theme-color" content="#ffb703">
+<link rel="canonical" href="https://www.example-banana.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "未满18香蕉",
+  "url": "https://www.example-banana.com/",
+  "slogan": "青春未满，甜度刚好",
+  "description": "未满18香蕉是关注青春活力与健康生活的年轻化香蕉品牌，主打自然熟成、轻食搭配与城市生活场景。",
+  "logo": "https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=200&q=60&auto=format&fit=crop",
+  "foundingDate": "2026-12-03",
+  "areaServed": "中国"
+}
+</script>
+<style>
+:root{
+  --brand:#ffb703;
+  --brand-deep:#e07a00;
+  --ink:#20303a;
+  --ink-soft:#4b5d68;
+  --bg:#fffdf7;
+  --bg-alt:#fff6e2;
+  --line:#f0dfbd;
+  --white:#ffffff;
+  --accent:#0d7a6b;
+  --radius:18px;
+  --shadow:0 10px 30px rgba(32,48,58,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--ink);text-decoration:none}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em;color:var(--ink)}
+h1{font-size:clamp(1.7rem,4.4vw,3rem)}
+h2{font-size:clamp(1.4rem,3vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2vw,1.35rem)}
+p{margin:0 0 1em;color:var(--ink-soft)}
+.container{width:min(1160px,92vw);margin:0 auto}
+.section{padding:clamp(2.6rem,6vw,5rem) 0}
+.section-alt{background:var(--bg-alt)}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;font-weight:700;
+  color:var(--brand-deep);background:#fff2cf;border-radius:999px;padding:.28em 1em;margin-bottom:1rem;
+}
+.lead{font-size:clamp(1rem,1.6vw,1.15rem);color:var(--ink-soft)}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,253,247,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.02em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.85rem;height:.85rem;border-radius:50%;background:var(--brand);display:inline-block;box-shadow:0 0 0 4px #ffe9b3}
+.nav-links{display:flex;gap:1.35rem;list-style:none;margin:0;padding:0;font-size:.94rem;font-weight:600}
+.nav-links a{padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover{color:var(--brand-deep);border-color:var(--brand)}
+.nav-toggle{
+  display:none;background:var(--white);border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;font-weight:700;color:var(--ink);cursor:pointer
+}
+@media (max-width:860px){
+  .nav-toggle{display:inline-block}
+  .nav-links{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;gap:0;background:var(--white);
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);padding:.4rem 0
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{display:block;padding:.85rem 5vw;border-bottom:1px solid #f7eeda}
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(1200px 420px at 85% -10%, #ffe6a8 0%, transparent 60%),
+    radial-gradient(900px 380px at 0% 110%, #d9f2ec 0%, transparent 55%),
+    var(--bg);
+  padding:clamp(2.4rem,6vw,5rem) 0 clamp(2rem,5vw,4rem);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.6rem,4vw,3.4rem);align-items:center}
+.hero h1{margin-bottom:.5em}
+.hero h1 em{font-style:normal;color:var(--brand-deep);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:.05em;height:.34em;
+  background:#ffe08a;border-radius:4px;z-index:-1
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;border:0;cursor:pointer;
+  font-family:inherit;font-size:.98rem;font-weight:700;padding:.78rem 1.5rem;border-radius:999px;
+  transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#2a1c00;box-shadow:0 8px 20px rgba(255,183,3,.38)}
+.btn-primary:hover{background:#ffc22e;transform:translateY(-2px)}
+.btn-ghost{background:var(--white);color:var(--ink);border:1.5px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:26px;box-shadow:var(--shadow);aspect-ratio:4/3.2;object-fit:cover}
+.hero-badge{
+  position:absolute;left:-.6rem;bottom:1.1rem;background:var(--white);
+  border-radius:16px;padding:.7rem 1rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;font-size:.85rem;font-weight:700
+}
+.hero-badge span{color:var(--brand-deep);font-size:1.25rem}
+@media (max-width:860px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-badge{left:.6rem;bottom:.6rem}
+}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:clamp(2rem,4vw,3rem)}
+.stat{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.15rem 1rem;text-align:center
+}
+.stat b{display:block;font-size:clamp(1.35rem,2.6vw,1.9rem);color:var(--brand-deep);line-height:1.2}
+.stat small{color:var(--ink-soft);font-size:.84rem}
+@media (max-width:640px){.stats{grid-template-columns:repeat(2,1fr)}}
+
+/* story */
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.6rem,4vw,3.2rem);align-items:center}
+.two-col img{border-radius:24px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover}
+@media (max-width:860px){.two-col{grid-template-columns:1fr}.two-col .order-2{order:-1}}
+.tick-list{list-style:none;margin:1.2rem 0 0;padding:0}
+.tick-list li{position:relative;padding-left:1.9rem;margin-bottom:.7rem;color:var(--ink-soft)}
+.tick-list li::before{
+  content:"✓";position:absolute;left:0;top:.05rem;width:1.3rem;height:1.3rem;border-radius:50%;
+  background:#d9f2ec;color:#0d7a6b;font-size:.8rem;font-weight:800;display:grid;place-items:center
+}
+
+/* section head */
+.section-head{max-width:720px;margin-bottom:clamp(1.6rem,3vw,2.4rem)}
+.section-head.center{margin-left:auto;margin-right:auto;text-align:center}
+
+/* product cards */
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(1rem,2.2vw,1.6rem)}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s,box-shadow .22s,border-color .22s
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#ffd97a}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.2rem 1.25rem 1.4rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{margin-bottom:.4rem;font-size:1.14rem}
+.card-body p{font-size:.93rem;margin-bottom:1rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;color:#0d7a6b;background:#e6f6f2;border-radius:999px;padding:.18em .75em;margin-bottom:.6rem}
+.card-meta{display:flex;justify-content:space-between;align-items:center;font-size:.84rem;color:var(--ink-soft);border-top:1px dashed var(--line);padding-top:.8rem}
+.card-actions{display:flex;gap:.5rem}
+.icon-btn{
+  border:1px solid var(--line);background:var(--white);border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.82rem;font-weight:700;color:var(--ink-soft);
+  padding:.32rem .7rem;transition:background .18s,color .18s,border-color .18s
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-deep)}
+.icon-btn.liked{background:#fff2cf;color:var(--brand-deep);border-color:#ffd97a}
+.icon-btn.saved{background:#e6f6f2;color:#0d7a6b;border-color:#a8e0d5}
+@media (max-width:960px){.cards{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:620px){.cards{grid-template-columns:1fr}}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.6rem}
+.chip{
+  border:1.5px solid var(--line);background:var(--white);border-radius:999px;cursor:pointer;
+  font-family:inherit;font-size:.88rem;font-weight:600;color:var(--ink-soft);padding:.42rem 1.1rem;
+  transition:all .18s
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#2a1c00}
+
+/* timeline */
+.timeline{position:relative;padding-left:1.6rem;border-left:2px solid #ffd97a}
+.timeline-item{position:relative;padding-bottom:1.6rem}
+.timeline-item::before{
+  content:"";position:absolute;left:calc(-1.6rem - 7px);top:.55rem;width:12px;height:12px;
+  border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px #fff2cf
+}
+.timeline-item h3{margin-bottom:.25rem;font-size:1.05rem}
+.timeline-item time{display:block;font-size:.8rem;color:var(--brand-deep);font-weight:700;letter-spacing:.05em;margin-bottom:.2rem}
+.timeline-item p{font-size:.94rem;margin:0}
+
+/* quote / lifestyle */
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem 1.35rem;position:relative
+}
+.quote::before{content:"“";font-size:3rem;color:#ffd97a;line-height:1;display:block;margin-bottom:-.6rem;font-family:Georgia,serif}
+.quote p{font-size:.95rem;margin-bottom:.9rem}
+.quote .who{font-size:.84rem;font-weight:700;color:var(--brand-deep)}
+@media (max-width:860px){.quote-grid{grid-template-columns:1fr}}
+
+/* article list */
+.article-list{display:grid;gap:1rem}
+.article{
+  display:grid;grid-template-columns:96px 1fr;gap:1.1rem;background:var(--white);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;align-items:center;
+  transition:border-color .2s,box-shadow .2s
+}
+.article:hover{border-color:#ffd97a;box-shadow:var(--shadow)}
+.article img{width:96px;height:76px;object-fit:cover;border-radius:12px}
+.article h3{font-size:1.02rem;margin-bottom:.25rem}
+.article p{font-size:.88rem;margin:0}
+.article .date{font-size:.78rem;color:var(--brand-deep);font-weight:700}
+@media (max-width:560px){
+  .article{grid-template-columns:1fr}
+  .article img{width:100%;height:150px}
+}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:14px;background:var(--white);margin-bottom:.75rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+  font-size:1rem;font-weight:700;color:var(--ink);padding:1rem 3rem 1rem 1.15rem;position:relative
+}
+.faq-q::after{content:"＋";position:absolute;right:1.1rem;top:50%;transform:translateY(-50%);color:var(--brand-deep);font-size:1.1rem;transition:transform .2s}
+.faq-q[aria-expanded="true"]::after{content:"－"}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.15rem}
+.faq-a p{font-size:.94rem;margin:.2rem 0 1rem}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(135deg,#0d7a6b,#0a5c51);color:#eafaf5;border-radius:26px;
+  padding:clamp(1.8rem,4vw,3.2rem);display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center
+}
+.cta h2{color:#fff;margin-bottom:.5rem}
+.cta p{color:#c9ece4;margin-bottom:1.2rem}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta-form input{
+  flex:1 1 200px;min-width:0;border:0;border-radius:999px;padding:.8rem 1.2rem;font-family:inherit;font-size:.95rem;
+  color:var(--ink);background:#ffffff
+}
+.cta-form .btn{background:var(--brand);color:#2a1c00}
+.cta-form .btn:hover{background:#ffc22e}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;font-size:.9rem;padding:.7rem 1.3rem;border-radius:999px;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;max-width:90vw;text-align:center
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+@media (max-width:860px){.cta{grid-template-columns:1fr}}
+
+/* footer */
+.site-footer{background:#173039;color:#c6d6dd;padding:clamp(2.4rem,5vw,3.6rem) 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:.98rem;margin-bottom:.8rem;letter-spacing:.04em}
+.site-footer p{color:#a9bcc5;font-size:.9rem}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem}
+.site-footer li{margin-bottom:.5rem}
+.site-footer a{color:#c6d6dd;transition:color .18s}
+.site-footer a:hover{color:var(--brand)}
+.footer-bottom{border-top:1px solid #2b4a55;margin-top:2rem;padding-top:1.2rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8fa6b0}
+@media (max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* back to top */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#2a1c00;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* modal */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(23,48,57,.55);display:none;place-items:center;z-index:300;padding:1rem
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:var(--white);border-radius:20px;max-width:460px;width:100%;padding:1.6rem;position:relative;
+  box-shadow:0 30px 60px rgba(0,0,0,.28)
+}
+.modal h3{margin-bottom:.6rem}
+.modal p{font-size:.94rem}
+.modal-close{
+  position:absolute;right:.8rem;top:.6rem;border:0;background:none;font-size:1.4rem;cursor:pointer;color:var(--ink-soft)
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>未满18香蕉</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks">菜单</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#story">品牌故事</a></li>
+      <li><a href="#products">风味系列</a></li>
+      <li><a href="#lifestyle">生活方式</a></li>
+      <li><a href="#news">品牌动态</a></li>
+      <li><a href="#faq">常见问答</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">青春未满 · 甜度刚好</span>
+        <h1>未满18香蕉，写给<em>年轻味蕾</em>的一封自然情书</h1>
+        <p class="lead">未满18香蕉相信，最好的味道来自刚刚好的成熟。我们走进南方阳光充沛的产区，只挑选自然熟成的果串，把青春里那份清甜、松弛与好奇，装进每一根香蕉里。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#products">浏览风味系列</a>
+          <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=900&q=70&auto=format&fit=crop" alt="阳光下自然熟成的未满18香蕉果串" loading="eager" width="900" height="720">
+        <div class="hero-badge"><span aria-hidden="true">✦</span>自然熟成 · 当日采摘</div>
+      </figure>
+    </div>
+    <div class="container">
+      <div class="stats">
+        <div class="stat"><b>12</b><small>年产区深耕</small></div>
+        <div class="stat"><b>5</b><small>大风味系列</small></div>
+        <div class="stat"><b>38</b><small>城市轻食门店</small></div>
+        <div class="stat"><b>96%</b><small>复购好评率</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="section" id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌故事</span>
+        <h2>为什么叫「未满18香蕉」</h2>
+        <p>18岁之前的那段时间，好奇心最满，顾虑最少。未满18香蕉想把这种状态做成一种可以咀嚼的生活方式：甜而不腻，松弛有度，永远留一点成长的余地。</p>
+      </div>
+      <div class="two-col">
+        <figure class="order-2">
+          <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=900&q=70&auto=format&fit=crop" alt="未满18香蕉品牌产区的成熟香蕉特写" loading="lazy" width="900" height="720">
+        </figure>
+        <div>
+          <h3>从一株苗，到一根刚刚好的香蕉</h3>
+          <p>未满18香蕉的故事开始于南方的香蕉产区。清晨露水未干时，果农会沿着蕉林逐串检查糖斑与果指弧度，只保留成熟度恰到好处的果串。这种近乎苛刻的挑选方式，构成了未满18香蕉对「刚好」两个字的理解。</p>
+          <p>我们把采收、分拣、催熟、配送拆成可追溯的环节，用稳定的温湿度让香蕉自然转色，不追速度，也不打扰它自己的节奏。这正是未满18香蕉希望传递给城市消费者的耐心。</p>
+          <ul class="tick-list">
+            <li>只选自然熟成果串，拒绝提前抢青</li>
+            <li>全程可追溯温控，冷链到店当日上架</li>
+            <li>轻量化包装，适配都市小份量日常</li>
+            <li>与产区农户长期协作，稳定收购价格</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS with filter + like + save -->
+  <section class="section section-alt" id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">风味系列</span>
+        <h2>五款未满18香蕉，五种日常心情</h2>
+        <p>按场景筛选你需要的未满18香蕉系列，轻点喜欢或收藏，把顺手的味道留在身边。</p>
+      </div>
+      <div class="filter-bar" id="filterBar">
+        <button class="chip active" data-filter="all">全部系列</button>
+        <button class="chip" data-filter="sweet">清甜型</button>
+        <button class="chip" data-filter="soft">绵密型</button>
+        <button class="chip" data-filter="mini">小份量</button>
+        <button class="chip" data-filter="fitness">轻食搭档</button>
+      </div>
+      <div class="cards" id="productCards">
+
+        <article class="card" data-cat="sweet">
+          <img src="https://images.unsplash.com/photo-1528825871115-3581a5387919?w=700&q=65&auto=format&fit=crop" alt="未满18香蕉清甜型香蕉单品展示" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">清甜型</span>
+            <h3>清甜初醒系列</h3>
+            <p>果肉清亮、甜度克制，适合早晨搭配燕麦或酸奶。未满18香蕉用它开启一天的第一口轻盈。</p>
+            <div class="card-meta">
+              <span>参考甜度 18°</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="soft">
+          <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=700&q=65&auto=format&fit=crop" alt="未满18香蕉绵密型熟成香蕉特写" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">绵密型</span>
+            <h3>绵密慢熟系列</h3>
+            <p>糖斑细密、口感绵软，适合做香蕉面包与奶昔。未满18香蕉把慢熟的耐心留给真正懂它的人。</p>
+            <div class="card-meta">
+              <span>参考甜度 22°</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="mini">
+          <img src="https://images.unsplash.com/photo-1571506165871-ee72a35bc9d4?w=700&q=65&auto=format&fit=crop" alt="未满18香蕉小份量香蕉组合装" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">小份量</span>
+            <h3>单人行小串系列</h3>
+            <p>三到四根一组的轻装规格，专为独居与小家庭设计。未满18香蕉让新鲜不再被浪费。</p>
+            <div class="card-meta">
+              <span>每串 3–4 根</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="fitness">
+          <img src="https://images.unsplash.com/photo-1543218024-57a70143c369?w=700&q=65&auto=format&fit=crop" alt="未满18香蕉作为运动轻食的能量搭配" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">轻食搭档</span>
+            <h3>运动能量系列</h3>
+            <p>成熟度稳定、便于携带，是跑步与瑜伽后的补给选择。未满18香蕉陪你把运动坚持成习惯。</p>
+            <div class="card-meta">
+              <span>便携 2 根装</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="sweet">
+          <img src="https://images.unsplash.com/photo-1490885578174-acda8905c2c6?w=700&q=65&auto=format&fit=crop" alt="未满18香蕉与奶制品的轻食组合" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">清甜型</span>
+            <h3>午后轻食系列</h3>
+            <p>与坚果、酸奶同盘的下午茶组合。未满18香蕉让忙碌的下午多一段不被打扰的甜。</p>
+            <div class="card-meta">
+              <span>下午茶推荐</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="soft">
+          <img src="https://images.unsplash.com/photo-1603052875302-d376b7c0638a?w=700&q=65&auto=format&fit=crop" alt="未满18香蕉烘焙原料场景" loading="lazy" width="700" height="438">
+          <div class="card-body">
+            <span class="tag">绵密型</span>
+            <h3>烘焙伙伴系列</h3>
+            <p>专为香蕉面包与松饼挑选的高熟度果，纤维细腻、香气饱满。未满18香蕉让厨房里的甜香更有底气。</p>
+            <div class="card-meta">
+              <span>烘焙专用熟度</span>
+              <div class="card-actions">
+                <button class="icon-btn like-btn" aria-pressed="false">♡ 喜欢</button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- LIFESTYLE -->
+  <section class="section" id="lifestyle">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">生活方式</span>
+        <h2>未满18香蕉，在城市里被这样吃</h2>
+        <p>我们把香蕉放回真实生活：早餐桌、健身房、共享办公区和周末厨房。未满18香蕉希望成为你日常里那一点不费力的健康。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote">
+          <p>早八人的早餐不需要复杂。一根未满18香蕉配一杯黑咖啡，五分钟解决，还能撑到午饭。</p>
+          <div class="who">— 品牌内容编辑 · 林一</div>
+        </div>
+        <div class="quote">
+          <p>跑完五公里我喜欢先吃半根未满18香蕉再拉伸，甜度和口感都很温和，不会给胃太多负担。</p>
+          <div class="who">— 城市跑团主理人 · 何川</div>
+        </div>
+        <div class="quote">
+          <p>周末做香蕉燕麦松饼时，用未满18香蕉的绵密系列，果香很稳，厨房新手也很难失败。</p>
+          <div class="who">— 独立烘焙爱好者 · 阿棠</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS + timeline -->
+  <section class="section section-alt" id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌动态</span>
+        <h2>未满18香蕉正在发生</h2>
+        <p>来自产区、门店与产品团队的最新记录，帮助你了解未满18香蕉这一年的节奏。</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <time>2026 · 12</time>
+              <h3>冬季轻食企划上线</h3>
+              <p>未满18香蕉与多家城市轻食门店联合推出冬季早餐组合，用清甜初醒系列搭配热饮，首周售出超过两万份。</p>
+            </div>
+            <div class="timeline-item">
+              <time>2026 · 09</time>
+              <h3>小串系列的包装减量</h3>
+              <p>未满18香蕉将小份量系列的包装材料减少三成，改用可回收纸浆托盘，让便利与克制同时成立。</p>
+            </div>
+            <div class="timeline-item">
+              <time>2026 · 05</time>
+              <h3>产区开放日</h3>
+              <p>来自十二个城市的用户走进未满18香蕉的协作蕉林，亲手记录果串的成熟度，见证「刚刚好」是怎样被挑出来的。</p>
+            </div>
+            <div class="timeline-item">
+              <time>2026 · 02</time>
+              <h3>新品绵密慢熟系列发布</h3>
+              <p>面向烘焙与奶昔场景的未满18香蕉绵密慢熟系列正式上市，首发即收到大量家庭厨房的配方投稿。</p>
+            </div>
+          </div>
+        </div>
+        <div class="article-list">
+          <a class="article" href="#news" aria-label="阅读未满18香蕉的熟成笔记">
+            <img src="https://images.unsplash.com/photo-1603833665858-e61d17a86224?w=300&q=60&auto=format&fit=crop" alt="未满18香蕉熟成过程记录" loading="lazy" width="300" height="240">
+            <div>
+              <span class="date">2026-11-18</span>
+              <h3>熟成笔记：糖斑出现的那三天</h3>
+              <p>为什么未满18香蕉更在意糖斑出现的节奏，而不是数字上的甜度？</p>
+            </div>
+          </a>
+          <a class="article" href="#news" aria-label="阅读未满18香蕉的城市轻食观察">
+            <img src="https://images.unsplash.com/photo-1543218024-57a70143c369?w=300&q=60&auto=format&fit=crop" alt="城市轻食中的未满18香蕉搭配" loading="lazy" width="300" height="240">
+            <div>
+              <span class="date">2026-10-06</span>
+              <h3>城市轻食观察：一根香蕉的位置</h3>
+              <p>在越来越轻的午餐里，未满18香蕉如何成为稳定又温和的一份能量。</p>
+            </div>
+          </a>
+          <a class="article" href="#news" aria-label="阅读未满18香蕉的果农协作记录">
+            <img src="https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=300&q=60&auto=format&fit=crop" alt="未满18香蕉协作果农的蕉林" loading="lazy" width="300" height="240">
+            <div>
+              <span class="date">2026-08-21</span>
+              <h3>与果农聊一聊收购价的稳定</h3>
+              <p>未满18香蕉坚持长期协作，是为了让好的成熟度不必被速度牺牲。</p>
+            </div>
+          </a>
+          <a class="article" href="#news" aria-label="阅读未满18香蕉的包装试验">
+            <img src="https://images.unsplash.com/photo-1587132137056-bfbf0166836e?w=300&q=60&auto=format&fit=crop" alt="未满18香蕉减量包装试验" loading="lazy" width="300" height="240">
+            <div>
+              <span class="date">2026-07-09</span>
+              <h3>包装减量试验的第一份数据</h3>
+              <p>减少三成材料后，未满18香蕉的运输损耗不升反降，原因藏在托盘设计里。</p>
+            </div>
+          </a>
+          <div style="display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.4rem">
+            <button class="btn btn-ghost" id="shareBtn" type="button">分享品牌页</button>
+            <button class="btn btn-ghost" id="copyBtn" type="button">复制链接</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section-head center">
+        <span class="eyebrow">常见问答</span>
+        <h2>关于未满18香蕉，你可能想知道</h2>
+        <p>点击问题展开答案，了解未满18香蕉在挑选、储存与食用上的细节。</p>
+      </div>
+      <div style="max-width:820px;margin:0 auto">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">未满18香蕉为什么强调「自然熟成」？</button>
+          <div class="faq-a"><p>自然熟成意味着尊重香蕉自己的节奏。未满18香蕉通过稳定的温湿度管理让果肉慢慢转甜，甜度与香气更均衡，口感也更细腻，不会出现外熟内硬的情况。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">买回家后应该怎么保存未满18香蕉？</button>
+          <div class="faq-a"><p>建议放在通风阴凉处，避免与冷饮一起放进冰箱冷藏。若未满18香蕉已进入绵密阶段，可以先分离果指，再冷藏一到两日，口感仍然稳定。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小份量系列适合哪些人？</button>
+          <div class="faq-a"><p>未满18香蕉的小份量系列适合独居、两人家庭或办公室分享。每串三到四根，基本可以在一周内吃完，减少因囤货造成的浪费。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">未满18香蕉的甜度是怎么标注的？</button>
+          <div class="faq-a"><p>页面上的参考甜度来自采收后固定批次的抽样测量，用于帮助你在清甜型与绵密型之间做选择。未满18香蕉更建议以口感描述为准，找到自己喜欢的成熟度。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌是否接受门店与烘焙合作？</button>
+          <div class="faq-a"><p>接受。未满18香蕉为轻食门店、咖啡馆与烘焙工作室提供稳定的熟度分级与配送方案，可以通过下方入口提交合作信息，我们会在三个工作日内回复。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / JOIN -->
+  <section class="section" id="join">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <span class="eyebrow" style="background:#0a5c51;color:#a8e0d5">加入未满18香蕉</span>
+          <h2>把刚刚好的味道，分享给更多人</h2>
+          <p>无论你是想把未满18香蕉带上货架的店主，还是愿意一起记录产区日常的内容伙伴，留下邮箱，我们会寄出合作手册与最新熟成日历。</p>
+          <form class="cta-form" id="joinForm">
+            <input type="email" id="joinEmail" placeholder="请输入你的邮箱" aria-label="请输入你的邮箱" required>
+            <button class="btn" type="submit">提交合作意向</button>
+          </form>
+        </div>
+        <div>
+          <p style="color:#eafaf5;font-size:.95rem;margin-bottom:.6rem"><strong>未满18香蕉 · 品牌联络</strong></p>
+          <p style="color:#c9ece4;font-size:.92rem">合作邮箱：hello@example-banana.com<br>门店咨询：周一至周五 10:00–18:00<br>产区地址：中国南方香蕉协作产区</p>
+          <button class="btn btn-ghost" type="button" id="reportBtn" style="margin-top:.6rem">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>未满18香蕉</h3>
+        <p>青春未满，甜度刚好。未满18香蕉专注自然熟成与都市轻食场景，把南方产区的阳光带给每一张日常餐桌。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#products">风味系列</a></li>
+          <li><a href="#lifestyle">生活方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>了解我们</h3>
+        <ul>
+          <li><a href="#news">品牌动态</a></li>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">加入我们</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li>hello@example-banana.com</li>
+          <li>工作日 10:00–18:00</li>
+          <li>中国南方香蕉协作产区</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 未满18香蕉 保留所有权利</span>
+      <span>自然熟成 · 轻食生活 · 城市风味</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">×</button>
+    <h3 id="modalTitle">反馈已收到</h3>
+    <p id="modalText">感谢你对未满18香蕉的关注，我们已记录你的反馈，将尽快处理并回复。</p>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* mobile nav */
+  var navToggle = document.getElementById('navToggle');
+  var navLinks = document.getElementById('navLinks');
+  navToggle.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navLinks.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* filter */
+  var chips = document.querySelectorAll('#filterBar .chip');
+  var cards = document.querySelectorAll('#productCards .card');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 款未满18香蕉系列');
+    });
+  });
+
+  /* like + save */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      btn.textContent = liked ? '♥ 已喜欢' : '♡ 喜欢';
+      showToast(liked ? '已为这款未满18香蕉点赞' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已收藏这款未满18香蕉系列' : '已取消收藏');
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var expanded = q.getAttribute('aria-expanded') === 'true';
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== q){
+          other.setAttribute('aria-expanded','false');
+          var a = other.nextElementSibling;
+          if(a) a.style.maxHeight = null;
+        }
+      });
+      q.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var panel = q.nextElementSibling;
+      if(panel){
+        panel.style.maxHeight = expanded ? null : (panel.scrollHeight + 'px');
+      }
+    });
+  });
+
+  /* share + copy */
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title: document.title, url: url}).catch(function(){});
+    } else {
+      showToast('请复制浏览器地址分享未满18香蕉品牌页');
+    }
+  });
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){ showToast('链接已复制，可分享未满18香蕉'); }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done, function(){ showToast('复制失败，请手动复制地址'); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = url; document.body.appendChild(t); t.select();
+      try { document.execCommand('copy'); done(); } catch(e){ showToast('复制失败，请手动复制地址'); }
+      document.body.removeChild(t);
+    }
+  });
+
+  /* join form */
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('joinEmail').value.trim();
+    if(!email || email.indexOf('@') < 0){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    document.getElementById('modalTitle').textContent = '合作意向已提交';
+    document.getElementById('modalText').textContent = '感谢你对未满18香蕉的关注，合作手册将发送至 ' + email + '，请留意查收。';
+    document.getElementById('modalMask').classList.add('show');
+    document.getElementById('joinEmail').value = '';
+  });
+
+  /* report */
+  document.getElementById('reportBtn').addEventListener('click', function(){
+    document.getElementById('modalTitle').textContent = '问题反馈';
+    document.getElementById('modalText').textContent = '如果你在浏览未满18香蕉品牌页时遇到内容或体验问题，可发送邮件至 hello@example-banana.com，我们会尽快跟进。';
+    document.getElementById('modalMask').classList.add('show');
+  });
+
+  document.getElementById('modalClose').addEventListener('click', function(){
+    document.getElementById('modalMask').classList.remove('show');
+  });
+  document.getElementById('modalMask').addEventListener('click', function(e){
+    if(e.target === this) this.classList.remove('show');
+  });
+
+  /* back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 500){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
